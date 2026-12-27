@@ -7,9 +7,9 @@ edition = "2024"
 anyhow = "1.0"
 axum = "0.8.9"
 chrono = "0.4"
-figment = { version = "0.10", default-features = false, features = ["toml"] }
-icalendar = { version = "0.17.17", features = ["chrono-tz"] }
-redis = { version = "1.8.5", default-features = false, features = [
+figment = { version = "0.11", default-features = false, features = ["toml"] }
+icalendar = { version = "0.17.19", features = ["chrono-tz"] }
+redis = { version = "1.8.6", default-features = false, features = [
   "connection-manager",
   "tokio-comp",
 ] }
